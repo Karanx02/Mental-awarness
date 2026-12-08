@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+ <title>Stress Management | Mindful Space</title>
+ <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+ <div class="bar">
+  <a class="logo" href="index.html">Mindful Space</a>
+  <div class="tools">
+   <button id="themeBtn" type="button">Dark mode</button>
+   <button id="menuBtn" type="button">Menu</button>
+  </div>
+  <nav aria-label="Main navigation">
+   <ul id="navList">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="stress.html" class="active">Stress Management</a></li>
+    <li><a href="assessment.html">Self-Assessment</a></li>
+    <li><a href="contact.html">Contact</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+<main>
+  <article>
+   <h1>Stress management</h1>
+   <p>Stress is a normal response. These techniques help when it builds up.</p>
+   <figure><img src="images/walk-dog.jpg" alt="A person walking a dog along a path through an autumn park" loading="lazy"><figcaption>A walk outdoors can ease stress</figcaption></figure>
+    <section>
+    <h2>Guided breathing</h2>
+    <div class="card" style="text-align:center">
+     <div class="orb" id="orb">ready</div>
+     <p id="breathText" aria-live="polite">Press start and follow the circle: in for 4 seconds, out for 4 seconds.</p>
+     <button type="button" id="breathBtn">Start</button>
+     <p>Cycles completed: <strong id="cycles">0</strong></p>
+    </div>
+   </section>
+   <section>
+    <h2>Techniques that help</h2>
+    <ol>
+     <li>Breathe slowly for two minutes.</li>
+     <li>Name 5 things you see, 4 you feel, 3 you hear, 2 you smell, 1 you taste.</li>
+     <li>Move your body: stretch or walk for 10 minutes.</li>
+     <li>Write down what is worrying you, then pick one action.</li>
+     <li>Take a break from screens before bed.</li>
+    </ol>
+   </section>
+   <section>
+    <h2>Build a daily routine</h2>
+    <ul id="habits" style="list-style:none;padding:0">
+     <li><label class="opt"><input type="checkbox"> Slept 7 or more hours</label></li>
+     <li><label class="opt"><input type="checkbox"> Drank enough water</label></li>
+     <li><label class="opt"><input type="checkbox"> Moved for 20 minutes</label></li>
+     <li><label class="opt"><input type="checkbox"> Spoke with a friend or family member</label></li>
+     <li><label class="opt"><input type="checkbox"> Took a screen break</label></li>
+    </ul>
+    <p>Progress: <strong id="habitCount">0 of 5</strong></p>
+   </section>
+  </article>
+</main>
+<footer>
+ <p>Mindful Space is for awareness and education only and is not a medical service. In a crisis, contact your local emergency number or a helpline.</p>
+ <p>&copy; 2026 Mindful Space | Web Technology Lab Project</p>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

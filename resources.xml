@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+  <resource id="1"><title>Understanding Stress</title><category>Stress</category><description>What stress is, its causes, and healthy ways to respond.</description><type>Guide</type></resource>
+  <resource id="2"><title>Sleep Hygiene Basics</title><category>Sleep</category><description>Habits for sleeping better, such as fixed bedtimes and less screen time.</description><type>Guide</type></resource>
+  <resource id="3"><title>Mindfulness Meditation Apps</title><category>Mindfulness</category><description>Apps offering guided meditations and breathing sessions.</description><type>App</type></resource>
+  <resource id="4"><title>Coping with Anxiety</title><category>Anxiety</category><description>Grounding techniques and thought-challenging exercises for everyday anxiety.</description><type>Guide</type></resource>
+  <resource id="5"><title>National and Local Helplines</title><category>Support</category><description>Find confidential helplines and counselling services in your country.</description><type>Helpline</type></resource>
+  <resource id="6"><title>Student Wellbeing Toolkit</title><category>Stress</category><description>Exam stress, time planning, and talking to a campus counsellor.</description><type>Toolkit</type></resource>
+</resources>

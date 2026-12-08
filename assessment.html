@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+ <title>Self-Assessment | Mindful Space</title>
+ <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+ <div class="bar">
+  <a class="logo" href="index.html">Mindful Space</a>
+  <div class="tools">
+   <button id="themeBtn" type="button">Dark mode</button>
+   <button id="menuBtn" type="button">Menu</button>
+  </div>
+  <nav aria-label="Main navigation">
+   <ul id="navList">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="stress.html">Stress Management</a></li>
+    <li><a href="assessment.html" class="active">Self-Assessment</a></li>
+    <li><a href="contact.html">Contact</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+<main>
+  <article>
+   <h1>Self-assessment questionnaire</h1>
+   <p class="notice">This is a self-reflection tool, not a diagnosis. Your answers stay on this page and are not sent anywhere.</p>
+   <form id="quiz" novalidate autocomplete="off">
+    <p>Over the last two weeks, how often have you experienced the following?</p>
+    <div id="questions"></div>
+    <p class="err" id="quizErr" role="alert"></p>
+    <button type="submit">See my summary</button>
+    <button type="reset" class="alt" id="quizReset">Clear</button>
+   </form>
+   <div id="quizResult" class="result" hidden></div>
+  </article>
+</main>
+<footer>
+ <p>Mindful Space is for awareness and education only and is not a medical service. In a crisis, contact your local emergency number or a helpline.</p>
+ <p>&copy; 2026 Mindful Space | Web Technology Lab Project</p>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

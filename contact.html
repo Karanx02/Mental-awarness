@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+ <title>Contact | Mindful Space</title>
+ <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+ <div class="bar">
+  <a class="logo" href="index.html">Mindful Space</a>
+  <div class="tools">
+   <button id="themeBtn" type="button">Dark mode</button>
+   <button id="menuBtn" type="button">Menu</button>
+  </div>
+  <nav aria-label="Main navigation">
+   <ul id="navList">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="stress.html">Stress Management</a></li>
+    <li><a href="assessment.html">Self-Assessment</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+<main>
+  <article>
+   <h1>Contact and support request</h1>
+   <p>Ask a question or request more information. Fields marked * are required.</p>
+   <figure><img class="quote-img" src="images/support-quote.jpg" alt="You are not alone, there are people who care and support you" loading="lazy"><figcaption>You are not alone: reach out for support</figcaption></figure>
+    <form id="contactForm" novalidate>
+    <fieldset>
+     <legend>Your details</legend>
+     <label for="name">Full name *</label>
+     <input id="name" type="text" autocomplete="name"><p class="err" id="nameErr"></p>
+     <label for="email">Email *</label>
+     <input id="email" type="email" autocomplete="email"><p class="err" id="emailErr"></p>
+     <label for="age">Age *</label>
+     <input id="age" type="number" min="10" max="100"><p class="err" id="ageErr"></p>
+    </fieldset>
+    <fieldset>
+     <legend>Your message</legend>
+     <label for="topic">Topic *</label>
+     <select id="topic"><option value="">Choose a topic</option><option>Stress</option><option>Sleep</option><option>Anxiety</option><option>General question</option></select>
+     <p class="err" id="topicErr"></p>
+     <label for="msg">Message * (at least 20 characters)</label>
+     <textarea id="msg" rows="5"></textarea><p class="err" id="msgErr"></p>
+     <p>Characters: <span id="charCount">0</span></p>
+    </fieldset>
+    <button type="submit">Send message</button>
+   </form>
+   <p id="formOk" class="ok" role="status"></p>
+  </article>
+</main>
+<footer>
+ <p>Mindful Space is for awareness and education only and is not a medical service. In a crisis, contact your local emergency number or a helpline.</p>
+ <p>&copy; 2026 Mindful Space | Web Technology Lab Project</p>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

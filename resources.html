@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+ <title>Wellness Resources | Mindful Space</title>
+ <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+ <div class="bar">
+  <a class="logo" href="index.html">Mindful Space</a>
+  <div class="tools">
+   <button id="themeBtn" type="button">Dark mode</button>
+   <button id="menuBtn" type="button">Menu</button>
+  </div>
+  <nav aria-label="Main navigation">
+   <ul id="navList">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="resources.html" class="active">Resources</a></li>
+    <li><a href="stress.html">Stress Management</a></li>
+    <li><a href="assessment.html">Self-Assessment</a></li>
+    <li><a href="contact.html">Contact</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+<main>
+  <article>
+   <h1>Wellness resources</h1>
+   <p>These entries come from an XML document that JavaScript parses and turns into cards.</p>
+   <figure><img src="images/sleep-brain.jpg" alt="Cartoon brain sleeping in a bed next to an alarm clock" loading="lazy"><figcaption>Good sleep supports a healthy mind</figcaption></figure>
+    <form class="card" onsubmit="return false">
+    <label for="search">Search resources</label>
+    <input type="search" id="search" placeholder="e.g. sleep, anxiety, helpline">
+    <label for="category">Category</label>
+    <select id="category"><option value="all">All categories</option></select>
+   </form>
+   <p id="count" aria-live="polite"></p>
+   <div class="cards" id="resourceList"></div>
+   <section>
+    <h2>Quick reference: common signs to notice</h2>
+    <div class="table-wrap">
+    <table>
+     <caption>Everyday signs and helpful first steps</caption>
+     <thead><tr><th scope="col">Sign</th><th scope="col">What it may look like</th><th scope="col">First step</th></tr></thead>
+     <tbody>
+      <tr><td>Stress</td><td>Tense muscles, racing thoughts</td><td>Slow breathing, short walk</td></tr>
+      <tr><td>Low mood</td><td>Loss of interest, tiredness</td><td>Talk to someone you trust</td></tr>
+      <tr><td>Poor sleep</td><td>Trouble falling or staying asleep</td><td>Fixed bedtime, screen break</td></tr>
+      <tr><td>Anxiety</td><td>Constant worry, restlessness</td><td>Grounding exercise, seek support</td></tr>
+     </tbody>
+    </table>
+    </div>
+   </section>
+  </article>
+</main>
+<footer>
+ <p>Mindful Space is for awareness and education only and is not a medical service. In a crisis, contact your local emergency number or a helpline.</p>
+ <p>&copy; 2026 Mindful Space | Web Technology Lab Project</p>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

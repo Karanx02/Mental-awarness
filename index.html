@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+ <title>Home | Mindful Space</title>
+ <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+ <div class="bar">
+  <a class="logo" href="index.html">Mindful Space</a>
+  <div class="tools">
+   <button id="themeBtn" type="button">Dark mode</button>
+   <button id="menuBtn" type="button">Menu</button>
+  </div>
+  <nav aria-label="Main navigation">
+   <ul id="navList">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="stress.html">Stress Management</a></li>
+    <li><a href="assessment.html">Self-Assessment</a></li>
+    <li><a href="contact.html">Contact</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+<main>
+  <article>
+   <section class="hero-split" aria-labelledby="heroTitle">
+    <div class="hero-text">
+     <h1 id="heroTitle">Your mind deserves the same care as your body.</h1>
+     <p>Learn about mental wellness, find trusted resources, manage stress, and check in with yourself. Start with one slow breath.</p>
+     <a class="btn" href="assessment.html">Take the self-assessment</a>
+    </div>
+    <div class="hero-art" role="img" aria-label="Illustration of a girl reading a book surrounded by flowers while a watering can nourishes her mind"></div>
+   </section>
+   <section>
+    <h2>Thought for today</h2>
+    <p class="quote" id="affirmation">Small steps still move you forward.</p>
+    <button type="button" id="newAff">Show another</button>
+   </section>
+   <section>
+    <h2>How are you feeling right now?</h2>
+    <div class="moods" role="group" aria-label="Mood picker">
+     <button type="button" data-mood="great" title="Great">&#128512;</button>
+     <button type="button" data-mood="okay" title="Okay">&#128578;</button>
+     <button type="button" data-mood="low" title="Low">&#128532;</button>
+     <button type="button" data-mood="stressed" title="Stressed">&#128547;</button>
+    </div>
+    <p id="moodMsg" class="result" hidden></p>
+   </section>
+   <section class="split">
+    <figure><svg class="wheel" viewBox="0 0 400 400" role="img" aria-label="Wheel of nine wellness dimensions: physical, emotional, academic and career, social, creative, spiritual, environmental, financial, intellectual">
+     <circle cx="200" cy="200" r="190" fill="var(--mist)"/>
+     <g><ellipse cx="200.0" cy="65.0" rx="46" ry="52" fill="#2f6f9f" transform="rotate(0 200.0 65.0)"/><text text-anchor="middle" font-size="12.5" font-weight="600" font-family="Segoe UI,system-ui,sans-serif" fill="#fff"><tspan x="200.0" y="69.0">Physical</tspan></text></g><g><ellipse cx="286.8" cy="96.6" rx="46" ry="52" fill="#3a7f9a" transform="rotate(40 286.8 96.6)"/><text text-anchor="middle" font-size="12.5" font-weight="600" font-family="Segoe UI,system-ui,sans-serif" fill="#fff"><tspan x="286.8" y="100.6">Emotional</tspan></text></g><g><ellipse cx="332.9" cy="176.6" rx="46" ry="52" fill="#3f8f94" transform="rotate(80 332.9 176.6)"/><text text-anchor="middle" font-size="12.5" font-weight="600" font-family="Segoe UI,system-ui,sans-serif" fill="#fff"><tspan x="332.9" y="173.6">Academic /</tspan><tspan x="332.9" y="187.6">Career</tspan></text></g><g><ellipse cx="316.9" cy="267.5" rx="46" ry="52" fill="#4a9a85" transform="rotate(120 316.9 267.5)"/><text text-anchor="middle" font-size="12.5" font-weight="600" font-family="Segoe UI,system-ui,sans-serif" fill="#fff"><tspan x="316.9" y="271.5">Social</tspan></text></g><g><ellipse cx="246.2" cy="326.9" rx="46" ry="52" fill="#5f9c80" transform="rotate(160 246.2 326.9)"/><text text-anchor="middle" font-size="12.5" font-weight="600" font-family="Segoe UI,system-ui,sans-serif" fill="#fff"><tspan x="246.2" y="330.9">Creative</tspan></text></g><g><ellipse cx="153.8" cy="326.9" rx="46" ry="52" fill="#7f9f55" transform="rotate(200 153.8 326.9)"/><text text-anchor="middle" font-size="12.5" font-weight="600" font-family="Segoe UI,system-ui,sans-serif" fill="#fff"><tspan x="153.8" y="330.9">Spiritual</tspan></text></g><g><ellipse cx="83.1" cy="267.5" rx="46" ry="52" fill="#c8963a" transform="rotate(240 83.1 267.5)"/><text text-anchor="middle" font-size="12.5" font-weight="600" font-family="Segoe UI,system-ui,sans-serif" fill="#1f2a44"><tspan x="83.1" y="264.5">Environ-</tspan><tspan x="83.1" y="278.5">mental</tspan></text></g><g><ellipse cx="67.1" cy="176.6" rx="46" ry="52" fill="#6a79b0" transform="rotate(280 67.1 176.6)"/><text text-anchor="middle" font-size="12.5" font-weight="600" font-family="Segoe UI,system-ui,sans-serif" fill="#fff"><tspan x="67.1" y="180.6">Financial</tspan></text></g><g><ellipse cx="113.2" cy="96.6" rx="46" ry="52" fill="#4f6296" transform="rotate(320 113.2 96.6)"/><text text-anchor="middle" font-size="12.5" font-weight="600" font-family="Segoe UI,system-ui,sans-serif" fill="#fff"><tspan x="113.2" y="100.6">Intellectual</tspan></text></g>
+     <circle cx="200" cy="200" r="72" fill="var(--card)" stroke="var(--line)" stroke-width="2"/>
+     <text x="200" y="198" text-anchor="middle" font-size="30" font-family="Georgia,serif" font-weight="bold" fill="var(--ink)">Self</text>
+     <text x="200" y="220" text-anchor="middle" font-size="11.5" font-family="Segoe UI,system-ui,sans-serif" fill="var(--ink)">Dimensions</text>
+     <text x="200" y="235" text-anchor="middle" font-size="11.5" font-family="Segoe UI,system-ui,sans-serif" fill="var(--ink)">of wellness</text>
+    </svg><figcaption>Dimensions of wellness</figcaption></figure>
+    <div>
+     <h2>Wellness has many dimensions</h2>
+     <p>Mental wellness is one part of a bigger picture. Physical health, emotions, relationships, work or study, money, creativity, spirituality, surroundings, and learning all affect each other.</p>
+     <p>When one dimension is out of balance, others often feel it. Use this wheel to notice where you need more care.</p>
+    </div>
+   </section>
+   <figure><img src="images/meditation.jpg" alt="Silhouette of a person meditating on a hilltop at sunset" loading="lazy"><figcaption>Taking a quiet moment for yourself</figcaption></figure>
+   <section>
+    <h2>Explore the site</h2>
+    <div class="cards">
+     <article class="card"><h3>Wellness resources</h3><p>Search guides, apps, and helplines.</p><a href="resources.html">Browse resources</a></article>
+     <article class="card"><h3>Stress management</h3><p>Techniques, a daily routine, and guided breathing.</p><a href="stress.html">Learn techniques</a></article>
+     <article class="card"><h3>Self-assessment</h3><p>A short, private questionnaire with a personal summary.</p><a href="assessment.html">Check in</a></article>
+    </div>
+   </section>
+  </article>
+</main>
+<footer>
+ <p>Mindful Space is for awareness and education only and is not a medical service. In a crisis, contact your local emergency number or a helpline.</p>
+ <p>&copy; 2026 Mindful Space | Web Technology Lab Project</p>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
